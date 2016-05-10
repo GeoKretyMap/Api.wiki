@@ -53,7 +53,7 @@ Welcome to the Api wiki!
 | missing            | X |   | X |   |   |   |
 | distancetravelled  | X | X | X | X |   |   |
 | state              | X | X | X | X |   |   |
-| image avatar uri   | X |   | X |   |   |   |
+| image avatar uri   | X | X |   |   |   |   |
 | last_pos_id        | ? | X |   |   |   |   |
 | last_log_id        | X | X | X |   |   | X |
 
@@ -72,7 +72,7 @@ Welcome to the Api wiki!
 | type id            | X | X | X |   |   |   |
 | type name          | X |   | X |   |   |   |
 | image title        | X |   |   |   |   |   |
-| image uri          | X | X |   |   |   |   |
+| image uri          | X |   |   |   |   |   |
 | image avatar title | X |   |   |   |   |   |
 | votes              | X |   |   |   |   |   |
 
