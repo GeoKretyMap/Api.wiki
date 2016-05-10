@@ -72,8 +72,8 @@ Welcome to the Api wiki!
 | type id            | X | X | X |   |   |   |
 | type name          | X |   | X |   |   |   |
 | image title        | X |   |   |   |   |   |
-| image uri          | X |   |   |   |   |   |
-| image avatar title | X |   | X |   |   |   |
+| image uri          | X | X |   |   |   |   |
+| image avatar title | X |   |   |   |   |   |
 | votes              | X |   |   |   |   |   |
 
 ## Moves
