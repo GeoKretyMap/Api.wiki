@@ -73,6 +73,7 @@ _The most effective method of synchronization in term of data completeness seems
 
 
 # Synchronization strategy
+## Basic
 
 1. Regularly download from `export2.php` (check minimum interval, with internal timestamp)
 1. Insert current date into new nodes
@@ -80,6 +81,7 @@ _The most effective method of synchronization in term of data completeness seems
 1. _Push_ found `gkid` in `pending` database
 1. Save current timestamp into `pending` database
 
+## Full
 2. Regularly _pop_ (as read) a `gkid` from `pending` database (check minimum interval, with internal timestamp)
 2. Load geokrety from `full` database
 2. Crawl geokrety page
