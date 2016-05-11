@@ -86,7 +86,7 @@ _The most effective method of synchronization in term of data completeness seems
 2. Load geokrety from `full` database
 2. Crawl geokrety page
 2. If last move is NOT in crawled page
-2. Crawl next page (loop to 8)
+2. Crawl next page (loop to 3)
 2. Merge existing moves into crawled geokret
 2. Load .csv move file
 2. Merge .csv move coordinates into crawled geokret
