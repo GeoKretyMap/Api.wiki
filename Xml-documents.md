@@ -2,10 +2,7 @@ The xml documents available at api.geokretymap.org are available in multiple kin
 
 # Basic informations
 
-## Urls:
 * https://api.geokretymap.org/gk/<gkid>
-* https://api.geokretymap.org/gk/57383
-* https://api.geokretymap.org/export2.php?gkid=57383 (deprecated)
 
 ## Example output:
 ```
@@ -18,11 +15,7 @@ The xml documents available at api.geokretymap.org are available in multiple kin
 
 # Full informations
 
-## Urls:
 * https://api.geokretymap.org/gk/<gkid>/details
-* https://api.geokretymap.org/gk/57383/details
-* https://api.geokretymap.org/export-details.php?gkid=57383 (deprecated)
-
 
 ## Example output:
 ```
