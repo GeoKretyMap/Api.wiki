@@ -5,6 +5,7 @@ There are many available methods to obtain informations from geokrety.org. But n
 * incremental synchronization with all available data
 * partial syn are limited to 10 days
 * not sure if export methods show updated data (description, log, logtype...)
+* `export2.php` doesn't provide just created Geokrety
 
 Those tables show which information is available per method.
 
