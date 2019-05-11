@@ -16,6 +16,9 @@ Basic by gkid **or** waypoint
 Full by gkid **or** waypoint
 * https://api.geokretymap.org/gkwpt/{$gkid}/{$wpt}/details
 
+Full by tracking code
+* https://api.geokretymap.org/nr/{$nr}
+
 Refresh Basic by gkid
 * https://api.geokretymap.org/gk/{$gkid}/dirty
 
