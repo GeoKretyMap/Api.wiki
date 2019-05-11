@@ -25,6 +25,10 @@ Refresh Basic by gkid
 Refresh Full by gkid
 * https://api.geokretymap.org/gk/{$gkid}/details/dirty
 
+
+***
+
+
 Update from export2 upstream datasource. Last update date is saved in xml. If none found use max (~10days).
 * https://api.geokretymap.org/update/gk
 
